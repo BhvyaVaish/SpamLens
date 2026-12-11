@@ -298,17 +298,3 @@ Not Spam
 - Pickle
 
 ---
-
-# 👨‍💻 Author
-
-### Bhvya Vaish
-
-LinkedIn
-
-https://linkedin.com/in/bhvya-vaish
-
----
-
-# ⭐ If you found this project useful
-
-Give this repository a ⭐ on GitHub.
